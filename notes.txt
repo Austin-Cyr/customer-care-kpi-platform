@@ -1,0 +1,23 @@
+--to generate a new dates worth of details
+
+--change the datedocker compose down
+python .\generator\generate_batch.py --date 2026-12-06
+
+--check docker ctr is running
+
+cd C:\Users\cyrau\Desktop\Austin_Projects\DE_CustCare_KPI\airflow
+docker compose ps
+
+--end of day
+--close down docker
+docker compose down
+
+-- to check for any open docker ctrs
+
+docker ps -a
+
+--to check wh in snowflake are suspended
+SHOW WAREHOUSES;
+-- to suspend wh manually
+ALTER WAREHOUSE DEV_CARE_KPI_WH SUSPEND;
+

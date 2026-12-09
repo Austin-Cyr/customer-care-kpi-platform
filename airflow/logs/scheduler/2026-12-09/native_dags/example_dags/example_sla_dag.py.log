@@ -1,0 +1,519 @@
+[2026-12-09T20:51:19.034+0000] {processor.py:186} INFO - Started process (PID=104) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:51:19.044+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T20:51:19.062+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.061+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:51:19.099+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:51:19.439+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.438+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_sla_dag
+[2026-12-09T20:51:19.461+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.461+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_sla_dag
+[2026-12-09T20:51:19.480+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.480+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:example_sla_dag
+[2026-12-09T20:51:19.501+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.501+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_sla_dag
+[2026-12-09T20:51:19.521+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.521+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_sla_dag
+[2026-12-09T20:51:19.540+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.539+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_sla_dag
+[2026-12-09T20:51:19.561+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.561+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_sla_dag
+[2026-12-09T20:51:19.585+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.584+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T20:51:19.616+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.616+0000] {dag.py:3262} INFO - Creating ORM DAG for example_sla_dag
+[2026-12-09T20:51:19.646+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:19.645+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:48:00+00:00, run_after=2026-12-09 20:50:00+00:00
+[2026-12-09T20:51:19.690+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.693 seconds
+[2026-12-09T20:51:49.973+0000] {processor.py:186} INFO - Started process (PID=167) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:51:49.975+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T20:51:49.979+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:49.979+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:51:49.994+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:51:50.034+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:50.032+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T20:51:50.080+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:51:50.080+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:48:00+00:00, run_after=2026-12-09 20:50:00+00:00
+[2026-12-09T20:51:50.108+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.142 seconds
+[2026-12-09T20:52:20.913+0000] {processor.py:186} INFO - Started process (PID=230) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:52:20.915+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T20:52:20.919+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:52:20.918+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:52:20.940+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:52:20.971+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:52:20.971+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T20:52:21.005+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:52:21.004+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:50:00+00:00, run_after=2026-12-09 20:52:00+00:00
+[2026-12-09T20:52:21.033+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.127 seconds
+[2026-12-09T20:52:51.414+0000] {processor.py:186} INFO - Started process (PID=293) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:52:51.417+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T20:52:51.434+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:52:51.432+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:52:51.467+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:52:51.534+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:52:51.534+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T20:52:51.572+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:52:51.571+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:50:00+00:00, run_after=2026-12-09 20:52:00+00:00
+[2026-12-09T20:52:51.611+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.214 seconds
+[2026-12-09T20:55:40.946+0000] {processor.py:186} INFO - Started process (PID=361) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:55:40.998+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T20:55:41.007+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:55:41.006+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:55:41.078+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T20:55:41.186+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:55:41.186+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T20:55:41.398+0000] {logging_mixin.py:190} INFO - [2026-12-09T20:55:41.397+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:52:00+00:00, run_after=2026-12-09 20:54:00+00:00
+[2026-12-09T20:55:41.469+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.590 seconds
+[2026-12-09T21:00:19.483+0000] {processor.py:186} INFO - Started process (PID=106) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:00:19.486+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:00:19.495+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:00:19.494+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:00:19.530+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:00:19.745+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:00:19.740+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:00:19.839+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:00:19.839+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:58:00+00:00, run_after=2026-12-09 21:00:00+00:00
+[2026-12-09T21:00:19.915+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.443 seconds
+[2026-12-09T21:01:00.578+0000] {processor.py:186} INFO - Started process (PID=169) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:01:00.584+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:01:00.590+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:01:00.590+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:01:00.669+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:01:00.802+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:01:00.801+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:01:00.871+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:01:00.871+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:58:00+00:00, run_after=2026-12-09 21:00:00+00:00
+[2026-12-09T21:01:00.934+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.387 seconds
+[2026-12-09T21:01:50.793+0000] {processor.py:186} INFO - Started process (PID=226) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:01:50.796+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:01:50.801+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:01:50.801+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:01:50.819+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:01:50.850+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:01:50.849+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:01:50.886+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:01:50.886+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 20:58:00+00:00, run_after=2026-12-09 21:00:00+00:00
+[2026-12-09T21:01:50.914+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.128 seconds
+[2026-12-09T21:02:42.856+0000] {processor.py:186} INFO - Started process (PID=308) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:02:42.859+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:02:42.863+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:02:42.862+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:02:42.879+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:02:42.915+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:02:42.914+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:02:42.955+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:02:42.955+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:00:00+00:00, run_after=2026-12-09 21:02:00+00:00
+[2026-12-09T21:02:42.989+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.141 seconds
+[2026-12-09T21:03:13.200+0000] {processor.py:186} INFO - Started process (PID=371) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:03:13.203+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:03:13.207+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:03:13.207+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:03:13.220+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:03:13.247+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:03:13.247+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:03:13.276+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:03:13.276+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:00:00+00:00, run_after=2026-12-09 21:02:00+00:00
+[2026-12-09T21:03:13.305+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.110 seconds
+[2026-12-09T21:03:44.264+0000] {processor.py:186} INFO - Started process (PID=434) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:03:44.266+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:03:44.270+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:03:44.269+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:03:44.285+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:03:44.314+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:03:44.313+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:03:44.346+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:03:44.346+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:00:00+00:00, run_after=2026-12-09 21:02:00+00:00
+[2026-12-09T21:03:44.376+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.119 seconds
+[2026-12-09T21:04:30.948+0000] {processor.py:186} INFO - Started process (PID=502) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:04:30.953+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:04:30.960+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:04:30.959+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:04:30.980+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:04:31.027+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:04:31.026+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:04:31.066+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:04:31.066+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:02:00+00:00, run_after=2026-12-09 21:04:00+00:00
+[2026-12-09T21:04:31.097+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.160 seconds
+[2026-12-09T21:05:02.193+0000] {processor.py:186} INFO - Started process (PID=565) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:05:02.195+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:05:02.199+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:05:02.199+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:05:02.214+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:05:02.246+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:05:02.245+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:05:02.279+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:05:02.279+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:02:00+00:00, run_after=2026-12-09 21:04:00+00:00
+[2026-12-09T21:05:02.311+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.128 seconds
+[2026-12-09T21:05:32.508+0000] {processor.py:186} INFO - Started process (PID=628) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:05:32.510+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:05:32.513+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:05:32.512+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:05:32.526+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:05:32.551+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:05:32.551+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:05:32.580+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:05:32.580+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:02:00+00:00, run_after=2026-12-09 21:04:00+00:00
+[2026-12-09T21:05:32.604+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.103 seconds
+[2026-12-09T21:06:02.865+0000] {processor.py:186} INFO - Started process (PID=691) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:06:02.867+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:06:02.871+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:06:02.871+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:06:02.886+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:06:02.915+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:06:02.914+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:06:02.945+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:06:02.945+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:04:00+00:00, run_after=2026-12-09 21:06:00+00:00
+[2026-12-09T21:06:02.974+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.116 seconds
+[2026-12-09T21:06:33.563+0000] {processor.py:186} INFO - Started process (PID=754) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:06:33.565+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:06:33.569+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:06:33.568+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:06:33.581+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:06:33.607+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:06:33.607+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:06:33.640+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:06:33.640+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:04:00+00:00, run_after=2026-12-09 21:06:00+00:00
+[2026-12-09T21:06:33.669+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-09T21:07:05.186+0000] {processor.py:186} INFO - Started process (PID=817) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:07:05.188+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:07:05.191+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:07:05.191+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:07:05.205+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:07:05.234+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:07:05.234+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:07:05.270+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:07:05.269+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:04:00+00:00, run_after=2026-12-09 21:06:00+00:00
+[2026-12-09T21:07:05.300+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.121 seconds
+[2026-12-09T21:07:35.938+0000] {processor.py:186} INFO - Started process (PID=880) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:07:35.940+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:07:35.944+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:07:35.944+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:07:35.960+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:07:35.994+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:07:35.994+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:07:36.031+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:07:36.031+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:04:00+00:00, run_after=2026-12-09 21:06:00+00:00
+[2026-12-09T21:07:36.060+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.130 seconds
+[2026-12-09T21:08:07.928+0000] {processor.py:186} INFO - Started process (PID=943) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:08:07.930+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:08:07.935+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:08:07.934+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:08:07.951+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:08:07.986+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:08:07.985+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:08:08.023+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:08:08.022+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:06:00+00:00, run_after=2026-12-09 21:08:00+00:00
+[2026-12-09T21:08:08.063+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.143 seconds
+[2026-12-09T21:08:39.752+0000] {processor.py:186} INFO - Started process (PID=1006) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:08:39.756+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:08:39.763+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:08:39.762+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:08:39.795+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:08:39.862+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:08:39.861+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:08:39.918+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:08:39.918+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:06:00+00:00, run_after=2026-12-09 21:08:00+00:00
+[2026-12-09T21:08:39.965+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.225 seconds
+[2026-12-09T21:09:10.787+0000] {processor.py:186} INFO - Started process (PID=1069) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:09:10.789+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:09:10.793+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:09:10.792+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:09:10.808+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:09:10.837+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:09:10.837+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:09:10.883+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:09:10.883+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:06:00+00:00, run_after=2026-12-09 21:08:00+00:00
+[2026-12-09T21:09:10.935+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.155 seconds
+[2026-12-09T21:09:41.894+0000] {processor.py:186} INFO - Started process (PID=1132) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:09:41.896+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:09:41.901+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:09:41.900+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:09:41.915+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:09:41.946+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:09:41.945+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:09:41.992+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:09:41.991+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:06:00+00:00, run_after=2026-12-09 21:08:00+00:00
+[2026-12-09T21:09:42.032+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.144 seconds
+[2026-12-09T21:10:12.265+0000] {processor.py:186} INFO - Started process (PID=1195) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:10:12.267+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:10:12.272+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:10:12.271+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:10:12.292+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:10:12.330+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:10:12.329+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:10:12.379+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:10:12.379+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:08:00+00:00, run_after=2026-12-09 21:10:00+00:00
+[2026-12-09T21:10:12.409+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.153 seconds
+[2026-12-09T21:10:42.853+0000] {processor.py:186} INFO - Started process (PID=1258) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:10:42.856+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:10:42.860+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:10:42.859+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:10:42.875+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:10:42.910+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:10:42.909+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:10:42.942+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:10:42.942+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:08:00+00:00, run_after=2026-12-09 21:10:00+00:00
+[2026-12-09T21:10:42.971+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.125 seconds
+[2026-12-09T21:11:13.721+0000] {processor.py:186} INFO - Started process (PID=1321) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:11:13.724+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:11:13.730+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:11:13.729+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:11:13.753+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:11:13.797+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:11:13.796+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:11:13.853+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:11:13.853+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:08:00+00:00, run_after=2026-12-09 21:10:00+00:00
+[2026-12-09T21:11:13.895+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.188 seconds
+[2026-12-09T21:11:44.860+0000] {processor.py:186} INFO - Started process (PID=1384) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:11:44.863+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:11:44.867+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:11:44.867+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:11:44.886+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:11:44.917+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:11:44.916+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:11:44.953+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:11:44.953+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:08:00+00:00, run_after=2026-12-09 21:10:00+00:00
+[2026-12-09T21:11:44.983+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.132 seconds
+[2026-12-09T21:12:15.745+0000] {processor.py:186} INFO - Started process (PID=1447) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:12:15.747+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:12:15.752+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:12:15.751+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:12:15.765+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:12:15.794+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:12:15.794+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:12:15.831+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:12:15.831+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:10:00+00:00, run_after=2026-12-09 21:12:00+00:00
+[2026-12-09T21:12:15.858+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.120 seconds
+[2026-12-09T21:12:45.988+0000] {processor.py:186} INFO - Started process (PID=1510) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:12:45.990+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:12:45.995+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:12:45.994+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:12:46.007+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:12:46.035+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:12:46.035+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:12:46.068+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:12:46.067+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:10:00+00:00, run_after=2026-12-09 21:12:00+00:00
+[2026-12-09T21:12:46.095+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.115 seconds
+[2026-12-09T21:13:16.302+0000] {processor.py:186} INFO - Started process (PID=1572) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:13:16.304+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:13:16.310+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:13:16.309+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:13:16.324+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:13:16.351+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:13:16.350+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:13:16.383+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:13:16.383+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:10:00+00:00, run_after=2026-12-09 21:12:00+00:00
+[2026-12-09T21:13:16.408+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.114 seconds
+[2026-12-09T21:13:46.552+0000] {processor.py:186} INFO - Started process (PID=1635) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:13:46.554+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:13:46.558+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:13:46.557+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:13:46.570+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:13:46.604+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:13:46.604+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:13:46.640+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:13:46.639+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:10:00+00:00, run_after=2026-12-09 21:12:00+00:00
+[2026-12-09T21:13:46.667+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.122 seconds
+[2026-12-09T21:14:17.173+0000] {processor.py:186} INFO - Started process (PID=1698) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:14:17.175+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:14:17.180+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:14:17.179+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:14:17.197+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:14:17.230+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:14:17.229+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:14:17.264+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:14:17.264+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:12:00+00:00, run_after=2026-12-09 21:14:00+00:00
+[2026-12-09T21:14:17.306+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.142 seconds
+[2026-12-09T21:14:47.448+0000] {processor.py:186} INFO - Started process (PID=1761) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:14:47.450+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:14:47.454+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:14:47.453+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:14:47.466+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:14:47.497+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:14:47.496+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:14:47.528+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:14:47.528+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:12:00+00:00, run_after=2026-12-09 21:14:00+00:00
+[2026-12-09T21:14:47.553+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-09T21:15:17.792+0000] {processor.py:186} INFO - Started process (PID=1824) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:15:17.794+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:15:17.799+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:15:17.798+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:15:17.818+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:15:17.850+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:15:17.849+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:15:17.881+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:15:17.881+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:12:00+00:00, run_after=2026-12-09 21:14:00+00:00
+[2026-12-09T21:15:17.908+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.124 seconds
+[2026-12-09T21:15:48.120+0000] {processor.py:186} INFO - Started process (PID=1887) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:15:48.122+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:15:48.126+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:15:48.126+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:15:48.141+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:15:48.171+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:15:48.171+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:15:48.217+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:15:48.216+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:12:00+00:00, run_after=2026-12-09 21:14:00+00:00
+[2026-12-09T21:15:48.249+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.137 seconds
+[2026-12-09T21:16:19.802+0000] {processor.py:186} INFO - Started process (PID=1950) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:16:19.814+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:16:19.831+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:16:19.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:16:19.961+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:16:20.657+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:16:20.649+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:16:20.772+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:16:20.771+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:14:00+00:00, run_after=2026-12-09 21:16:00+00:00
+[2026-12-09T21:16:20.844+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 1.061 seconds
+[2026-12-09T21:16:51.294+0000] {processor.py:186} INFO - Started process (PID=2013) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:16:51.296+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:16:51.302+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:16:51.301+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:16:51.321+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:16:51.353+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:16:51.352+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:16:51.387+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:16:51.387+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:14:00+00:00, run_after=2026-12-09 21:16:00+00:00
+[2026-12-09T21:16:51.417+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.130 seconds
+[2026-12-09T21:17:25.373+0000] {processor.py:186} INFO - Started process (PID=2069) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:17:25.375+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:17:25.380+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:17:25.379+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:17:25.394+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:17:25.426+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:17:25.426+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:17:25.463+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:17:25.463+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:14:00+00:00, run_after=2026-12-09 21:16:00+00:00
+[2026-12-09T21:17:25.495+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.132 seconds
+[2026-12-09T21:17:56.385+0000] {processor.py:186} INFO - Started process (PID=2132) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:17:56.388+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:17:56.393+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:17:56.392+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:17:56.409+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:17:56.448+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:17:56.448+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:17:56.504+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:17:56.503+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:14:00+00:00, run_after=2026-12-09 21:16:00+00:00
+[2026-12-09T21:17:56.540+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.163 seconds
+[2026-12-09T21:18:27.248+0000] {processor.py:186} INFO - Started process (PID=2195) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:18:27.250+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:18:27.255+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:18:27.255+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:18:27.273+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:18:27.307+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:18:27.306+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:18:27.345+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:18:27.345+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:16:00+00:00, run_after=2026-12-09 21:18:00+00:00
+[2026-12-09T21:18:27.373+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.136 seconds
+[2026-12-09T21:18:57.943+0000] {processor.py:186} INFO - Started process (PID=2258) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:18:57.945+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:18:57.949+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:18:57.949+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:18:57.965+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:18:57.997+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:18:57.996+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:18:58.030+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:18:58.030+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:16:00+00:00, run_after=2026-12-09 21:18:00+00:00
+[2026-12-09T21:18:58.057+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.121 seconds
+[2026-12-09T21:19:28.853+0000] {processor.py:186} INFO - Started process (PID=2321) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:19:28.856+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:19:28.861+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:19:28.860+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:19:28.879+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:19:28.911+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:19:28.911+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:19:28.948+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:19:28.948+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:16:00+00:00, run_after=2026-12-09 21:18:00+00:00
+[2026-12-09T21:19:28.987+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.144 seconds
+[2026-12-09T21:20:10.469+0000] {processor.py:186} INFO - Started process (PID=2384) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:20:10.471+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:20:10.476+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:20:10.475+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:20:10.489+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:20:10.517+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:20:10.516+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:20:10.551+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:20:10.550+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:18:00+00:00, run_after=2026-12-09 21:20:00+00:00
+[2026-12-09T21:20:10.578+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.116 seconds
+[2026-12-09T21:20:41.339+0000] {processor.py:186} INFO - Started process (PID=2447) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:20:41.350+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:20:41.363+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:20:41.362+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:20:41.412+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:20:41.484+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:20:41.484+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:20:41.527+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:20:41.527+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:18:00+00:00, run_after=2026-12-09 21:20:00+00:00
+[2026-12-09T21:20:41.565+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.249 seconds
+[2026-12-09T21:21:11.940+0000] {processor.py:186} INFO - Started process (PID=2510) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:21:11.942+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:21:11.946+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:21:11.945+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:21:11.960+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:21:11.990+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:21:11.989+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:21:12.027+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:21:12.027+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:18:00+00:00, run_after=2026-12-09 21:20:00+00:00
+[2026-12-09T21:21:12.054+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.121 seconds
+[2026-12-09T21:21:42.759+0000] {processor.py:186} INFO - Started process (PID=2573) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:21:42.761+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:21:42.766+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:21:42.765+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:21:42.780+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:21:42.809+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:21:42.809+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:21:42.838+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:21:42.838+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:18:00+00:00, run_after=2026-12-09 21:20:00+00:00
+[2026-12-09T21:21:42.864+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-09T21:22:13.532+0000] {processor.py:186} INFO - Started process (PID=2636) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:22:13.535+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:22:13.539+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:22:13.538+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:22:13.553+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:22:13.584+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:22:13.583+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:22:13.617+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:22:13.616+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:20:00+00:00, run_after=2026-12-09 21:22:00+00:00
+[2026-12-09T21:22:13.647+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.121 seconds
+[2026-12-09T21:22:47.101+0000] {processor.py:186} INFO - Started process (PID=2699) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:22:47.107+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:22:47.127+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:22:47.117+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:22:47.233+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:22:47.962+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:22:47.961+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:22:48.076+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:22:48.074+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:20:00+00:00, run_after=2026-12-09 21:22:00+00:00
+[2026-12-09T21:22:48.167+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 1.097 seconds
+[2026-12-09T21:23:18.275+0000] {processor.py:186} INFO - Started process (PID=2762) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:23:18.277+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:23:18.281+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:23:18.280+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:23:18.295+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:23:18.324+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:23:18.324+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:23:18.355+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:23:18.355+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:20:00+00:00, run_after=2026-12-09 21:22:00+00:00
+[2026-12-09T21:23:18.384+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.116 seconds
+[2026-12-09T21:23:48.647+0000] {processor.py:186} INFO - Started process (PID=2825) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:23:48.649+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:23:48.653+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:23:48.653+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:23:48.667+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:23:48.697+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:23:48.696+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:23:48.727+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:23:48.727+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:20:00+00:00, run_after=2026-12-09 21:22:00+00:00
+[2026-12-09T21:23:48.757+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.118 seconds
+[2026-12-09T21:24:24.694+0000] {processor.py:186} INFO - Started process (PID=2888) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:24:24.699+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:24:24.711+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:24:24.710+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:24:24.826+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:24:28.514+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:24:28.506+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:24:28.665+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:24:28.655+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:22:00+00:00, run_after=2026-12-09 21:24:00+00:00
+[2026-12-09T21:24:28.793+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 4.129 seconds
+[2026-12-09T21:24:59.543+0000] {processor.py:186} INFO - Started process (PID=2951) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:24:59.546+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:24:59.552+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:24:59.551+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:24:59.570+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:24:59.596+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:24:59.596+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:24:59.630+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:24:59.630+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:22:00+00:00, run_after=2026-12-09 21:24:00+00:00
+[2026-12-09T21:24:59.659+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.124 seconds
+[2026-12-09T21:25:34.131+0000] {processor.py:186} INFO - Started process (PID=3016) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:25:34.133+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:25:34.138+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:25:34.137+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:25:34.154+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:25:34.186+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:25:34.186+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:25:34.232+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:25:34.232+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:22:00+00:00, run_after=2026-12-09 21:24:00+00:00
+[2026-12-09T21:25:34.264+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.141 seconds
+[2026-12-09T21:26:05.264+0000] {processor.py:186} INFO - Started process (PID=3079) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:26:05.266+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:26:05.269+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:26:05.269+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:26:05.286+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:26:05.322+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:26:05.321+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:26:05.360+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:26:05.360+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:24:00+00:00, run_after=2026-12-09 21:26:00+00:00
+[2026-12-09T21:26:05.392+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.137 seconds
+[2026-12-09T21:28:34.011+0000] {processor.py:186} INFO - Started process (PID=3119) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:28:34.015+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:28:34.021+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:28:34.020+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:28:34.055+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:28:34.110+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:28:34.110+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:28:34.202+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:28:34.201+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:26:00+00:00, run_after=2026-12-09 21:28:00+00:00
+[2026-12-09T21:28:34.268+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.277 seconds
+[2026-12-09T21:30:11.631+0000] {processor.py:186} INFO - Started process (PID=86) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:30:11.633+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:30:11.637+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:30:11.636+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:30:11.650+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:30:11.678+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:30:11.678+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:30:11.712+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:30:11.711+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:28:00+00:00, run_after=2026-12-09 21:30:00+00:00
+[2026-12-09T21:30:11.738+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-09T21:39:09.928+0000] {processor.py:186} INFO - Started process (PID=150) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:39:09.934+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:39:09.941+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:39:09.940+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:39:10.020+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:39:18.706+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:39:18.705+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:39:18.857+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:39:18.856+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:36:00+00:00, run_after=2026-12-09 21:38:00+00:00
+[2026-12-09T21:39:18.944+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 9.055 seconds
+[2026-12-09T21:39:49.477+0000] {processor.py:186} INFO - Started process (PID=213) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:39:49.479+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:39:49.482+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:39:49.482+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:39:49.499+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:39:49.533+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:39:49.533+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:39:49.563+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:39:49.563+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:36:00+00:00, run_after=2026-12-09 21:38:00+00:00
+[2026-12-09T21:39:49.594+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.125 seconds
+[2026-12-09T21:40:20.244+0000] {processor.py:186} INFO - Started process (PID=276) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:40:20.246+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:40:20.249+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:40:20.248+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:40:20.264+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:40:20.290+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:40:20.290+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:40:20.330+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:40:20.330+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:38:00+00:00, run_after=2026-12-09 21:40:00+00:00
+[2026-12-09T21:40:20.359+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.122 seconds
+[2026-12-09T21:40:51.193+0000] {processor.py:186} INFO - Started process (PID=339) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:40:51.197+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:40:51.200+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:40:51.199+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:40:51.228+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:40:51.291+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:40:51.291+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:40:51.347+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:40:51.346+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:38:00+00:00, run_after=2026-12-09 21:40:00+00:00
+[2026-12-09T21:40:51.383+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.212 seconds
+[2026-12-09T21:41:21.462+0000] {processor.py:186} INFO - Started process (PID=401) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:41:21.464+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:41:21.466+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:41:21.465+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:41:21.477+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:41:21.499+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:41:21.499+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:41:21.528+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:41:21.528+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:38:00+00:00, run_after=2026-12-09 21:40:00+00:00
+[2026-12-09T21:41:21.557+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.100 seconds
+[2026-12-09T21:41:52.220+0000] {processor.py:186} INFO - Started process (PID=465) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:41:52.222+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:41:52.225+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:41:52.225+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:41:52.241+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:41:52.270+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:41:52.270+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:41:52.304+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:41:52.303+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:38:00+00:00, run_after=2026-12-09 21:40:00+00:00
+[2026-12-09T21:41:52.334+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.121 seconds
+[2026-12-09T21:42:22.834+0000] {processor.py:186} INFO - Started process (PID=528) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:42:22.836+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:42:22.838+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:42:22.838+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:42:22.851+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:42:22.878+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:42:22.878+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:42:22.911+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:42:22.911+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:40:00+00:00, run_after=2026-12-09 21:42:00+00:00
+[2026-12-09T21:42:22.936+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.109 seconds
+[2026-12-09T21:42:53.462+0000] {processor.py:186} INFO - Started process (PID=591) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:42:53.466+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:42:53.470+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:42:53.469+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:42:53.499+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:42:53.566+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:42:53.565+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:42:53.642+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:42:53.641+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:40:00+00:00, run_after=2026-12-09 21:42:00+00:00
+[2026-12-09T21:42:53.688+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.244 seconds
+[2026-12-09T21:43:24.522+0000] {processor.py:186} INFO - Started process (PID=654) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:43:24.524+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:43:24.527+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:43:24.526+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:43:24.547+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:43:24.575+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:43:24.575+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:43:24.610+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:43:24.610+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:40:00+00:00, run_after=2026-12-09 21:42:00+00:00
+[2026-12-09T21:43:24.640+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.128 seconds
+[2026-12-09T21:43:54.880+0000] {processor.py:186} INFO - Started process (PID=717) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:43:54.882+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:43:54.884+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:43:54.884+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:43:54.903+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:43:54.944+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:43:54.943+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:43:54.982+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:43:54.982+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:40:00+00:00, run_after=2026-12-09 21:42:00+00:00
+[2026-12-09T21:43:55.013+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.141 seconds
+[2026-12-09T21:44:25.296+0000] {processor.py:186} INFO - Started process (PID=781) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:44:25.304+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:44:25.315+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:44:25.312+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:44:25.411+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:44:25.573+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:44:25.572+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:44:25.730+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:44:25.730+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:42:00+00:00, run_after=2026-12-09 21:44:00+00:00
+[2026-12-09T21:44:25.791+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.540 seconds
+[2026-12-09T21:44:56.398+0000] {processor.py:186} INFO - Started process (PID=844) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:44:56.400+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:44:56.403+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:44:56.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:44:56.417+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:44:56.447+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:44:56.447+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:44:56.483+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:44:56.483+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:42:00+00:00, run_after=2026-12-09 21:44:00+00:00
+[2026-12-09T21:44:56.507+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.116 seconds
+[2026-12-09T21:45:27.352+0000] {processor.py:186} INFO - Started process (PID=908) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:45:27.354+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:45:27.356+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:45:27.355+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:45:27.368+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:45:27.398+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:45:27.398+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:45:27.447+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:45:27.447+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:42:00+00:00, run_after=2026-12-09 21:44:00+00:00
+[2026-12-09T21:45:27.477+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.131 seconds
+[2026-12-09T21:45:58.185+0000] {processor.py:186} INFO - Started process (PID=971) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:45:58.187+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:45:58.190+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:45:58.190+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:45:58.211+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:45:58.249+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:45:58.249+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:45:58.291+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:45:58.290+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:42:00+00:00, run_after=2026-12-09 21:44:00+00:00
+[2026-12-09T21:45:58.321+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.146 seconds
+[2026-12-09T21:56:27.118+0000] {processor.py:186} INFO - Started process (PID=86) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:56:27.120+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:56:27.124+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:56:27.124+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:56:27.140+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:56:27.179+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:56:27.179+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:56:27.221+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:56:27.220+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:54:00+00:00, run_after=2026-12-09 21:56:00+00:00
+[2026-12-09T21:56:27.255+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.144 seconds
+[2026-12-09T21:56:58.336+0000] {processor.py:186} INFO - Started process (PID=149) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:56:58.339+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:56:58.344+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:56:58.343+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:56:58.363+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:56:58.400+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:56:58.399+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:56:58.437+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:56:58.436+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:54:00+00:00, run_after=2026-12-09 21:56:00+00:00
+[2026-12-09T21:56:58.542+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.214 seconds
+[2026-12-09T21:57:28.878+0000] {processor.py:186} INFO - Started process (PID=213) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:57:28.880+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:57:28.884+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:57:28.884+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:57:28.897+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:57:28.924+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:57:28.923+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:57:28.953+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:57:28.953+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:54:00+00:00, run_after=2026-12-09 21:56:00+00:00
+[2026-12-09T21:57:28.978+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.106 seconds
+[2026-12-09T21:57:59.322+0000] {processor.py:186} INFO - Started process (PID=276) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:57:59.324+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-09T21:57:59.327+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:57:59.327+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:57:59.339+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-09T21:57:59.364+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:57:59.363+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-09T21:57:59.392+0000] {logging_mixin.py:190} INFO - [2026-12-09T21:57:59.392+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-09 21:54:00+00:00, run_after=2026-12-09 21:56:00+00:00
+[2026-12-09T21:57:59.415+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.099 seconds
