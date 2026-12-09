@@ -1,0 +1,13 @@
+﻿.venv/
+__pycache__/
+*.pyc
+data/incoming/
+dbt_care_kpis/target/
+dbt_care_kpis/dbt_packages/
+dbt_care_kpis/logs/
+.env
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/.terraform.lock.hcl
