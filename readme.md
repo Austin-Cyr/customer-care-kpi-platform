@@ -1,4 +1,4 @@
-# Customer Care KPI Platform (Slice 1)
+# Customer Care KPI Platform
 
 An end-to-end batch data engineering pipeline for **Customer Care KPIs**—ingesting daily operational CSV batches (`PHONE_STATS` and `TIME_MANAGEMENT`), running data quality checks, transforming data in **Snowflake** via a **dbt** project, orchestrating workflows with **Apache Airflow**, provisioning cloud objects with **Terraform**, and visualizing metrics in **Snowsight Dashboard**.
 
