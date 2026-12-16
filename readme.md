@@ -1,6 +1,6 @@
 # Customer Care KPI Platform (Slice 1)
 
-An end-to-end batch data engineering pipeline for **Slice 1 (Customer Care KPIs)**—ingesting daily operational CSV batches (`PHONE_STATS` and `TIME_MANAGEMENT`), running data quality checks, transforming data in **Snowflake** via a **dbt** project, orchestrating workflows with **Apache Airflow**, provisioning cloud objects with **Terraform**, and visualizing metrics in **Snowsight**.
+An end-to-end batch data engineering pipeline for **Customer Care KPIs**—ingesting daily operational CSV batches (`PHONE_STATS` and `TIME_MANAGEMENT`), running data quality checks, transforming data in **Snowflake** via a **dbt** project, orchestrating workflows with **Apache Airflow**, provisioning cloud objects with **Terraform**, and visualizing metrics in **Snowsight Dashboard**.
 
 ---
 
@@ -87,3 +87,9 @@ docker compose up -d
 # Stop containers when finished to free local memory:
 docker compose down
 ```
+
+## Visualizing
+
+### 1. Create summary statistic queries
+
+### 2. Create charts from queries
