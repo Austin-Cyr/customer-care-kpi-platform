@@ -1,4 +1,4 @@
-CREATE OR REPLACE TABLE DEV_CARE_KPI_DB.MARTS.FCT_AGENT_DAILY_KPIS
+
     COMMENT = 'Daily agent-level phone and time management KPIs at the (kpi_date, agent_name, team_name) grain.'
 AS
 WITH phone_daily AS (

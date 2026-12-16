@@ -1,0 +1,21 @@
+SELECT
+    TRIM(call_id) AS call_id,
+    TRIM(agent_name) AS agent_name,
+    UPPER(TRIM(team_name)) AS team_name,
+    call_date,
+    UPPER(TRIM(call_direction)) AS call_direction,
+    call_duration_seconds,
+    ROUND(call_duration_seconds / 60.0, 2) AS call_duration_minutes,
+    wait_time_seconds,
+    UPPER(TRIM(call_outcome)) AS call_outcome,
+    COALESCE(is_refused_or_unanswered, FALSE) AS is_refused_or_unanswered,
+    NOT COALESCE(is_refused_or_unanswered, FALSE) AS is_answered,
+    batch_date,
+    created_at,
+    source_file_name,
+    loaded_at
+FROM {{ source('raw', 'phone_stats') }}
+QUALIFY ROW_NUMBER() OVER (
+    PARTITION BY call_id
+    ORDER BY created_at DESC NULLS LAST, loaded_at DESC NULLS LAST
+) = 1

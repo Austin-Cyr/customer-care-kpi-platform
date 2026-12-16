@@ -1,0 +1,83 @@
+version: 2
+
+models:
+  - name: stg_phone_stats
+    description: Deduplicated call-level phone statistics standardized from RAW.PHONE_STATS.
+    columns:
+      - name: call_id
+        description: Unique call identifier after deduplication.
+        data_tests:
+          - not_null
+          - unique
+      - name: agent_name
+        description: Agent name associated with the call.
+        data_tests:
+          - not_null
+      - name: team_name
+        description: Standardized uppercase care team name.
+        data_tests:
+          - not_null
+      - name: call_date
+        description: Calendar date of the call.
+        data_tests:
+          - not_null
+      - name: call_duration_seconds
+        description: Active call handling/talk duration in seconds.
+      - name: wait_time_seconds
+        description: Queue wait time in seconds.
+
+  - name: stg_time_management
+    description: Deduplicated daily agent worked minutes standardized from RAW.TIME_MANAGEMENT.
+    columns:
+      - name: agent_name
+        description: Agent name for the daily time entry.
+        data_tests:
+          - not_null
+      - name: team_name
+        description: Standardized uppercase care team name.
+        data_tests:
+          - not_null
+      - name: work_date
+        description: Date of worked time.
+        data_tests:
+          - not_null
+      - name: minutes_worked
+        description: Total worked minutes for the agent, team, and date.
+        data_tests:
+          - not_null
+
+  - name: fct_agent_daily_kpis
+    description: Daily agent-level phone and time management KPIs at the (kpi_date, agent_name, team_name) grain.
+    columns:
+      - name: kpi_date
+        description: KPI reporting date.
+        data_tests:
+          - not_null
+      - name: agent_name
+        description: Agent name.
+        data_tests:
+          - not_null
+      - name: team_name
+        description: Standardized uppercase care team name.
+        data_tests:
+          - not_null
+      - name: minutes_worked
+        description: Daily worked minutes (0 when no time entry exists).
+        data_tests:
+          - not_null
+      - name: phone_calls_count
+        description: Total call count for the day (0 when no calls exist).
+        data_tests:
+          - not_null
+
+  - name: fct_team_daily_kpis
+    description: Daily team-level rolled-up care KPIs at the (kpi_date, team_name) grain.
+    columns:
+      - name: kpi_date
+        description: KPI reporting date.
+        data_tests:
+          - not_null
+      - name: team_name
+        description: Standardized uppercase care team name.
+        data_tests:
+          - not_null

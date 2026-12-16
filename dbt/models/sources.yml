@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: DEV_CARE_KPI_DB
+    schema: RAW
+    tables:
+      - name: phone_stats
+      - name: time_management

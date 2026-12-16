@@ -1,0 +1,12 @@
+care_kpi_snowflake:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: placeholder
+      user: placeholder
+      role: SYSADMIN
+      warehouse: DEV_CARE_KPI_WH
+      database: DEV_CARE_KPI_DB
+      schema: STAGING
+      threads: 4
